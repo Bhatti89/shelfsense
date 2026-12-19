@@ -1,0 +1,11 @@
+numpy
+pandas
+pyarrow
+scikit-learn
+lightgbm
+psycopg[binary]
+sentence-transformers
+torch
+ultralytics
+opencv-python-headless
+motmetrics
