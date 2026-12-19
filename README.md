@@ -72,8 +72,28 @@ Python · PyTorch · YOLO11 (Ultralytics) · ByteTrack · LightGBM · Stable Dif
 
 NoorMart is fictional: its sales, stock and customers are simulated. The shelf photos (SKU-110K) and store videos (CAVIAR) are public research datasets.
 
-## Source code
+## What's in this repository
 
-The code lives in a private repository. If you are hiring and want to see it, email me and I will walk you through the code on a call.
+The core of the system: the store simulator, the forecasting, churn and promo models, the shelf detector, the gap finder, the camera analytics and the copilot.
+
+| File | What it does |
+| --- | --- |
+| `backend/catalog.py` | NoorMart's fictional catalogue: branches, suppliers and about 600 grocery SKUs |
+| `backend/sim.py` | Simulates 2 years of daily sales, stock, orders, footfall and loyalty customers, keeping true demand next to observed sales |
+| `backend/db.py`, `backend/summaries.sql` | Loads the simulated data into PostgreSQL and builds the pre-aggregated tables |
+| `backend/forecast.py` | 14-day demand forecast for every SKU and branch with one global LightGBM model; stock-out days are left out of training |
+| `backend/churn.py` | Loyalty churn model on monthly snapshots with a time-based split |
+| `backend/whatif.py` | Promo what-if: discount elasticity measured from two years of past promotions |
+| `shelf_detector/` | YOLO11s fine-tuned on SKU-110K: data preparation, training, independent re-scoring, and the run's results and plots |
+| `backend/gaps.py` | Finds empty facings on a shelf photo from the detected products |
+| `backend/store_vision.py` | YOLO person detection and ByteTrack tracking on the CAVIAR videos, scored with MOTA and IDF1 |
+| `backend/rag.py` | Retrieval over the store's SOPs with bge-small embeddings |
+| `backend/copilot.py` | Ask the Store: a router and read-only SQL tools compute every figure, the LLM only writes the words |
+| `knowledge/` | The 16 SOP documents the copilot answers from (fictional) |
+| `models/*.json` | Metrics written by the training scripts |
+
+Not in this repo: the web API, the React app, the promo image studio, trained weights and data. If you're hiring and want to see the rest, email me (the address is on my profile) and I'll walk you through the whole system on a call.
+
+The code is here to read and review, not to reuse. See [LICENSE](LICENSE).
 
 © 2026 Wasil Nadeem. All rights reserved.
