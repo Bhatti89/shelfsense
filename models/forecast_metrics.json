@@ -1,0 +1,347 @@
+{
+ "features": [
+  "branch",
+  "category",
+  "sku_id",
+  "dow",
+  "dom",
+  "month",
+  "ramadan",
+  "ramadan_day",
+  "eid_holiday",
+  "to_fitr",
+  "to_adha",
+  "sale_event",
+  "promo",
+  "price",
+  "price_rel",
+  "temp_c",
+  "base_price",
+  "popularity",
+  "shelf_life_days",
+  "house_brand",
+  "aisle",
+  "lag14",
+  "lag21",
+  "lag28",
+  "lag35",
+  "lag42",
+  "lag364",
+  "mean7",
+  "mean28",
+  "mean91",
+  "std28",
+  "promo_lag_mean28"
+ ],
+ "horizon_days": 14,
+ "evaluations": [
+  {
+   "period": "Ramadan & Eid 2026",
+   "start": "2026-02-01",
+   "end": "2026-03-31",
+   "rows": 177708,
+   "wape_model": 0.3611,
+   "wape_baseline": 0.4255,
+   "bias_model": -0.0293,
+   "bias_baseline": -0.0746,
+   "weekly_wape_model": 0.1643,
+   "weekly_wape_baseline": 0.2355,
+   "by_category": [
+    {
+     "category": "Atta & Rice",
+     "model": 0.3734,
+     "baseline": 0.4144
+    },
+    {
+     "category": "Baby Care",
+     "model": 0.4464,
+     "baseline": 0.4641
+    },
+    {
+     "category": "Biscuits",
+     "model": 0.3598,
+     "baseline": 0.4001
+    },
+    {
+     "category": "Chips & Nimko",
+     "model": 0.3416,
+     "baseline": 0.4041
+    },
+    {
+     "category": "Chocolates & Sweets",
+     "model": 0.3489,
+     "baseline": 0.4033
+    },
+    {
+     "category": "Cleaning",
+     "model": 0.4063,
+     "baseline": 0.4342
+    },
+    {
+     "category": "Cooking Oil & Ghee",
+     "model": 0.3828,
+     "baseline": 0.4475
+    },
+    {
+     "category": "Dairy",
+     "model": 0.3498,
+     "baseline": 0.3894
+    },
+    {
+     "category": "Dates & Dry Fruit",
+     "model": 0.4093,
+     "baseline": 0.6241
+    },
+    {
+     "category": "Detergents",
+     "model": 0.3575,
+     "baseline": 0.3814
+    },
+    {
+     "category": "Eggs & Bread",
+     "model": 0.3586,
+     "baseline": 0.3882
+    },
+    {
+     "category": "Frozen Food",
+     "model": 0.3874,
+     "baseline": 0.4706
+    },
+    {
+     "category": "Ice Cream",
+     "model": 0.3602,
+     "baseline": 0.4117
+    },
+    {
+     "category": "Juices & Sharbat",
+     "model": 0.3667,
+     "baseline": 0.5392
+    },
+    {
+     "category": "Oral & Skin Care",
+     "model": 0.3801,
+     "baseline": 0.4052
+    },
+    {
+     "category": "Pulses & Besan",
+     "model": 0.3623,
+     "baseline": 0.4582
+    },
+    {
+     "category": "Shampoo & Soap",
+     "model": 0.363,
+     "baseline": 0.3869
+    },
+    {
+     "category": "Soft Drinks",
+     "model": 0.349,
+     "baseline": 0.4532
+    },
+    {
+     "category": "Spices",
+     "model": 0.3566,
+     "baseline": 0.4026
+    },
+    {
+     "category": "Sugar & Salt",
+     "model": 0.3538,
+     "baseline": 0.4168
+    },
+    {
+     "category": "Tea & Coffee",
+     "model": 0.398,
+     "baseline": 0.434
+    },
+    {
+     "category": "Tissues & Paper",
+     "model": 0.3715,
+     "baseline": 0.406
+    },
+    {
+     "category": "Vermicelli & Desserts",
+     "model": 0.3963,
+     "baseline": 0.521
+    },
+    {
+     "category": "Water",
+     "model": 0.3472,
+     "baseline": 0.3899
+    }
+   ]
+  },
+  {
+   "period": "Jul\u2013Sep 2026",
+   "start": "2026-07-01",
+   "end": "2026-09-30",
+   "rows": 277104,
+   "wape_model": 0.3539,
+   "wape_baseline": 0.3807,
+   "bias_model": -0.0109,
+   "bias_baseline": -0.0078,
+   "weekly_wape_model": 0.1482,
+   "weekly_wape_baseline": 0.1733,
+   "by_category": [
+    {
+     "category": "Atta & Rice",
+     "model": 0.3745,
+     "baseline": 0.391
+    },
+    {
+     "category": "Baby Care",
+     "model": 0.4312,
+     "baseline": 0.4444
+    },
+    {
+     "category": "Biscuits",
+     "model": 0.3531,
+     "baseline": 0.3776
+    },
+    {
+     "category": "Chips & Nimko",
+     "model": 0.3335,
+     "baseline": 0.3561
+    },
+    {
+     "category": "Chocolates & Sweets",
+     "model": 0.349,
+     "baseline": 0.3696
+    },
+    {
+     "category": "Cleaning",
+     "model": 0.3956,
+     "baseline": 0.4132
+    },
+    {
+     "category": "Cooking Oil & Ghee",
+     "model": 0.3896,
+     "baseline": 0.4141
+    },
+    {
+     "category": "Dairy",
+     "model": 0.3429,
+     "baseline": 0.36
+    },
+    {
+     "category": "Dates & Dry Fruit",
+     "model": 0.4435,
+     "baseline": 0.4595
+    },
+    {
+     "category": "Detergents",
+     "model": 0.3524,
+     "baseline": 0.3704
+    },
+    {
+     "category": "Eggs & Bread",
+     "model": 0.3495,
+     "baseline": 0.3701
+    },
+    {
+     "category": "Frozen Food",
+     "model": 0.3851,
+     "baseline": 0.411
+    },
+    {
+     "category": "Ice Cream",
+     "model": 0.3468,
+     "baseline": 0.4177
+    },
+    {
+     "category": "Juices & Sharbat",
+     "model": 0.3456,
+     "baseline": 0.3706
+    },
+    {
+     "category": "Oral & Skin Care",
+     "model": 0.3733,
+     "baseline": 0.3898
+    },
+    {
+     "category": "Pulses & Besan",
+     "model": 0.3608,
+     "baseline": 0.3797
+    },
+    {
+     "category": "Shampoo & Soap",
+     "model": 0.3618,
+     "baseline": 0.3811
+    },
+    {
+     "category": "Soft Drinks",
+     "model": 0.3468,
+     "baseline": 0.3853
+    },
+    {
+     "category": "Spices",
+     "model": 0.359,
+     "baseline": 0.3789
+    },
+    {
+     "category": "Sugar & Salt",
+     "model": 0.342,
+     "baseline": 0.3605
+    },
+    {
+     "category": "Tea & Coffee",
+     "model": 0.3875,
+     "baseline": 0.4056
+    },
+    {
+     "category": "Tissues & Paper",
+     "model": 0.3599,
+     "baseline": 0.3789
+    },
+    {
+     "category": "Vermicelli & Desserts",
+     "model": 0.3806,
+     "baseline": 0.3971
+    },
+    {
+     "category": "Water",
+     "model": 0.3449,
+     "baseline": 0.3729
+    }
+   ]
+  }
+ ],
+ "replay": {
+  "Ramadan & Eid 2026": {
+   "baseline": {
+    "lost_share": 0.0149,
+    "avg_stock_days": 4.23
+   },
+   "model": {
+    "lost_share": 0.0012,
+    "avg_stock_days": 4.94
+   }
+  },
+  "Jul\u2013Sep 2026": {
+   "baseline": {
+    "lost_share": 0.0031,
+    "avg_stock_days": 4.63
+   },
+   "model": {
+    "lost_share": 0.0005,
+    "avg_stock_days": 5.12
+   }
+  }
+ },
+ "importance": {
+  "mean28": 0.6466,
+  "mean91": 0.2439,
+  "mean7": 0.0439,
+  "category": 0.0125,
+  "dow": 0.0059,
+  "ramadan": 0.005,
+  "promo": 0.0048,
+  "temp_c": 0.004,
+  "dom": 0.0036,
+  "eid_holiday": 0.0033,
+  "price_rel": 0.0031,
+  "month": 0.0029,
+  "popularity": 0.0023,
+  "ramadan_day": 0.002,
+  "branch": 0.0017
+ },
+ "rounds": 640
+}

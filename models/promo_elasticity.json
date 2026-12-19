@@ -1,0 +1,703 @@
+{
+ "method": "pre-promo baseline (21 non-promo days), weighted log-linear fit per category",
+ "fitted_on": "2024-10-01 .. 2026-09-30",
+ "promo_days": 225749,
+ "categories": {
+  "Atta & Rice": {
+   "bump": 1.1119,
+   "elasticity": 0.52,
+   "r2": 0.98,
+   "rmse_pct": 0.4,
+   "promo_days": 12114,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.176,
+     "days": 4518
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.211,
+     "days": 3714
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.241,
+     "days": 2916
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.305,
+     "days": 966
+    }
+   ]
+  },
+  "Baby Care": {
+   "bump": 1.0976,
+   "elasticity": 0.656,
+   "r2": 0.875,
+   "rmse_pct": 1.4,
+   "promo_days": 7746,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.18,
+     "days": 3030
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.206,
+     "days": 2598
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.302,
+     "days": 1470
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.299,
+     "days": 648
+    }
+   ]
+  },
+  "Biscuits": {
+   "bump": 1.0866,
+   "elasticity": 1.494,
+   "r2": 0.985,
+   "rmse_pct": 1.1,
+   "promo_days": 11502,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.258,
+     "days": 3570
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.401,
+     "days": 4506
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.522,
+     "days": 2118
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.643,
+     "days": 1308
+    }
+   ]
+  },
+  "Chips & Nimko": {
+   "bump": 1.0418,
+   "elasticity": 1.896,
+   "r2": 0.935,
+   "rmse_pct": 3.2,
+   "promo_days": 9696,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.313,
+     "days": 2874
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.358,
+     "days": 3114
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.593,
+     "days": 2196
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.846,
+     "days": 1512
+    }
+   ]
+  },
+  "Chocolates & Sweets": {
+   "bump": 0.9854,
+   "elasticity": 2.143,
+   "r2": 0.991,
+   "rmse_pct": 1.2,
+   "promo_days": 8202,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.246,
+     "days": 3022
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.377,
+     "days": 2340
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.58,
+     "days": 2038
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.868,
+     "days": 802
+    }
+   ]
+  },
+  "Cleaning": {
+   "bump": 1.0561,
+   "elasticity": 1.116,
+   "r2": 0.99,
+   "rmse_pct": 0.7,
+   "promo_days": 10416,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.189,
+     "days": 2706
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.27,
+     "days": 3744
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.342,
+     "days": 2784
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.473,
+     "days": 1182
+    }
+   ]
+  },
+  "Cooking Oil & Ghee": {
+   "bump": 1.0622,
+   "elasticity": 0.885,
+   "r2": 0.893,
+   "rmse_pct": 1.9,
+   "promo_days": 9024,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.182,
+     "days": 2687
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.214,
+     "days": 2904
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.267,
+     "days": 2251
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.417,
+     "days": 1182
+    }
+   ]
+  },
+  "Dairy": {
+   "bump": 1.0876,
+   "elasticity": 1.04,
+   "r2": 0.919,
+   "rmse_pct": 1.8,
+   "promo_days": 15630,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.224,
+     "days": 4530
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.288,
+     "days": 5166
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.338,
+     "days": 4086
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.521,
+     "days": 1848
+    }
+   ]
+  },
+  "Dates & Dry Fruit": {
+   "bump": 1.0706,
+   "elasticity": 1.148,
+   "r2": 0.719,
+   "rmse_pct": 4.2,
+   "promo_days": 7375,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.179,
+     "days": 3135
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.348,
+     "days": 2062
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.424,
+     "days": 1596
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.348,
+     "days": 582
+    }
+   ]
+  },
+  "Detergents": {
+   "bump": 1.0282,
+   "elasticity": 1.239,
+   "r2": 0.957,
+   "rmse_pct": 1.4,
+   "promo_days": 6881,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.158,
+     "days": 2318
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.278,
+     "days": 2685
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.35,
+     "days": 1526
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.43,
+     "days": 352
+    }
+   ]
+  },
+  "Eggs & Bread": {
+   "bump": 1.1018,
+   "elasticity": 0.813,
+   "r2": 0.843,
+   "rmse_pct": 2.1,
+   "promo_days": 11160,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.215,
+     "days": 3780
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.226,
+     "days": 3906
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.356,
+     "days": 2346
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.381,
+     "days": 1128
+    }
+   ]
+  },
+  "Frozen Food": {
+   "bump": 1.1033,
+   "elasticity": 1.271,
+   "r2": 0.928,
+   "rmse_pct": 2.1,
+   "promo_days": 11094,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.257,
+     "days": 3588
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.347,
+     "days": 3564
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.515,
+     "days": 2664
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.531,
+     "days": 1278
+    }
+   ]
+  },
+  "Ice Cream": {
+   "bump": 1.0894,
+   "elasticity": 1.333,
+   "r2": 0.962,
+   "rmse_pct": 1.5,
+   "promo_days": 5876,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.242,
+     "days": 1896
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.363,
+     "days": 2040
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.487,
+     "days": 1496
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.535,
+     "days": 444
+    }
+   ]
+  },
+  "Juices & Sharbat": {
+   "bump": 0.9025,
+   "elasticity": 2.22,
+   "r2": 0.875,
+   "rmse_pct": 4.9,
+   "promo_days": 8334,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.176,
+     "days": 3330
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.199,
+     "days": 2394
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.534,
+     "days": 1944
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.745,
+     "days": 666
+    }
+   ]
+  },
+  "Oral & Skin Care": {
+   "bump": 1.0698,
+   "elasticity": 1.123,
+   "r2": 0.985,
+   "rmse_pct": 0.8,
+   "promo_days": 8040,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.197,
+     "days": 2574
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.297,
+     "days": 3048
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.363,
+     "days": 1542
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.476,
+     "days": 876
+    }
+   ]
+  },
+  "Pulses & Besan": {
+   "bump": 0.9347,
+   "elasticity": 1.549,
+   "r2": 0.853,
+   "rmse_pct": 3.7,
+   "promo_days": 8568,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.147,
+     "days": 2280
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.152,
+     "days": 3222
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.32,
+     "days": 2118
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.529,
+     "days": 948
+    }
+   ]
+  },
+  "Shampoo & Soap": {
+   "bump": 1.0755,
+   "elasticity": 1.177,
+   "r2": 0.986,
+   "rmse_pct": 0.8,
+   "promo_days": 10302,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.22,
+     "days": 4374
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.291,
+     "days": 2964
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.415,
+     "days": 2268
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.489,
+     "days": 696
+    }
+   ]
+  },
+  "Soft Drinks": {
+   "bump": 1.0735,
+   "elasticity": 1.637,
+   "r2": 0.911,
+   "rmse_pct": 2.8,
+   "promo_days": 13554,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.299,
+     "days": 4404
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.358,
+     "days": 5502
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.607,
+     "days": 2592
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.702,
+     "days": 1056
+    }
+   ]
+  },
+  "Spices": {
+   "bump": 1.027,
+   "elasticity": 1.176,
+   "r2": 0.981,
+   "rmse_pct": 1.0,
+   "promo_days": 15510,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.168,
+     "days": 5340
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.241,
+     "days": 4920
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.317,
+     "days": 3474
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.469,
+     "days": 1776
+    }
+   ]
+  },
+  "Sugar & Salt": {
+   "bump": 1.0279,
+   "elasticity": 0.721,
+   "r2": 0.884,
+   "rmse_pct": 1.6,
+   "promo_days": 6836,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.121,
+     "days": 2777
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.138,
+     "days": 2169
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.191,
+     "days": 1176
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.302,
+     "days": 714
+    }
+   ]
+  },
+  "Tea & Coffee": {
+   "bump": 1.075,
+   "elasticity": 0.988,
+   "r2": 0.918,
+   "rmse_pct": 1.6,
+   "promo_days": 8719,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.179,
+     "days": 2320
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.287,
+     "days": 3189
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.319,
+     "days": 2592
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.446,
+     "days": 618
+    }
+   ]
+  },
+  "Tissues & Paper": {
+   "bump": 1.0984,
+   "elasticity": 0.988,
+   "r2": 0.987,
+   "rmse_pct": 0.6,
+   "promo_days": 6048,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.212,
+     "days": 2010
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.299,
+     "days": 2118
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.372,
+     "days": 1362
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.443,
+     "days": 558
+    }
+   ]
+  },
+  "Vermicelli & Desserts": {
+   "bump": 0.9618,
+   "elasticity": 1.544,
+   "r2": 0.592,
+   "rmse_pct": 7.2,
+   "promo_days": 7464,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.099,
+     "days": 2790
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.345,
+     "days": 2436
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.235,
+     "days": 1734
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.628,
+     "days": 504
+    }
+   ]
+  },
+  "Water": {
+   "bump": 1.0977,
+   "elasticity": 0.839,
+   "r2": 0.974,
+   "rmse_pct": 0.8,
+   "promo_days": 5658,
+   "cells": [
+    {
+     "discount": 0.10000000149011612,
+     "lift": 1.202,
+     "days": 2268
+    },
+    {
+     "discount": 0.15000000596046448,
+     "lift": 1.247,
+     "days": 1734
+    },
+    {
+     "discount": 0.20000000298023224,
+     "lift": 1.337,
+     "days": 1314
+    },
+    {
+     "discount": 0.25,
+     "lift": 1.382,
+     "days": 342
+    }
+   ]
+  }
+ }
+}
