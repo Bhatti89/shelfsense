@@ -4,8 +4,6 @@
 
 ShelfSense is the AI system for a six-branch supermarket chain. It reads every sale, looks at every shelf and watches the store cameras, then tells the manager what to order, which shelf is empty, which customers are about to stop shopping and what to put on promotion.
 
-**Live:** https://shelfsense.twinstackstudio.com
-
 ![ShelfSense home page with a 3D model of the store](./assets/shelfsense-story.png)
 
 ## Results
@@ -76,6 +74,6 @@ NoorMart is fictional: its sales, stock and customers are simulated. The shelf p
 
 ## Source code
 
-The source code is private. This repository shows what the system does and how well it works. I'm happy to walk through the code and design in an interview.
+The code lives in a private repository. If you are hiring and want to see it, email me and I will walk you through the code on a call.
 
 © 2026 Wasil Nadeem. All rights reserved.
