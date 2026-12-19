@@ -1,0 +1,21 @@
+{
+ "images": 599,
+ "synthetic_gap_recall": 0.7028,
+ "false_gaps_per_image": 1.15,
+ "examples": [
+  "gap_example_0.jpg",
+  "gap_example_1.jpg",
+  "gap_example_2.jpg",
+  "gap_example_3.jpg",
+  "gap_example_4.jpg",
+  "gap_example_5.jpg"
+ ],
+ "recall_by_products_removed": {
+  "1": 0.647,
+  "2": 0.732,
+  "3": 0.778,
+  "4": 0.665
+ },
+ "products_per_image": 147.9,
+ "method": "1-4 neighbouring products erased by inpainting; a gap counts as found if a reported gap covers >50% of the erased width. False gaps = gaps reported on the untouched photo where the hand labels show products."
+}
